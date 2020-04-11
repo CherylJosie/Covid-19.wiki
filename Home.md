@@ -1,67 +1,85 @@
 Welcome to the Covid-19 wiki! This spreadsheet processes, graphs, and models the Johns Hopkins Covid-19 world time series. Importing updated data is simple and many revealing graphs are generated.
 
-![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-raw-world-.png)
+All three raw series are plotted together for a sanity check on the integrity of the import:
 
-All three raw series are plotted together for a sanity check on the integrity of the import.
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-raw-world-.png)
 
 The .ods spreadsheet auto-fills unexpectedly decreasing time series data in confirmed, deaths, recovered with a copy of the previous value (i.e. decreasing value is assumed goof) and plots the data on a chart as expected.
 
 No manual adjustment of the plot data range is required after importing the latest data. The imported data is auto-filled with a copy of the last/greatest date or datum through to the end of the initialized/plotted cell (chart data) range. All plots still look OK after import, and only minor adjustments of the plot axes formatting may be optionally preferred to zoom in on the dates or ranges of interest.
 
-![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-processed-world-.png)
+A daily differentiation series is also plotted to detect short-term trends:
 
-A daily differentiation series is also plotted to detect short-term trends.
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-processed-world-.png)
 
 In addition to plots of the confirmed, deaths, and recovered data from Johns Hopkins, the .ods spreadsheet generates processed plots from the Johns Hopkins database that look like this:
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-deaths-per-100k-world.png)
 
-The world plots include a Gaussian model that is visually fit by the user to the deaths data. The deaths/day/100K is calculated from the Wikipedia estimate of world population.
+The world plots include a Gaussian model that is visually fit by the user to the deaths data. The deaths/day/100K is calculated from the Wikipedia estimate of [World population](https://en.wikipedia.org/wiki/World_population).
+
+The database can be filtered and plotted by nation:
+
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-raw-italy-.png)
+
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-processed-italy-.png)
+
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-deaths-per-100k-italy.png)
+
+The nation plots include a Gaussian model that is visually fit by the user to the deaths data. The deaths/day/100K is calculated from the Wikipedia estimate of national population on [each nation's respective Wikipedia page](https://en.wikipedia.org/wiki/Italy).
+
+Two nations can be compared side-by-side:
+
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-07-deaths-per-100k-spain-us.png)
+
+The two nations can be separated by a time shift for clarity. The model peak still reports the actual timing:
+
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-deaths-per-100k-spain-us-shift.png)
+
+The time shifts are controlled by a set of variables called 'offset':
+
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/Screenshot%20from%202020-04-10%2021-16-18.png)
+
+Additionally, the world Gaussian model can also be offset in time from its associated data for clarity:
+
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/Screenshot%20from%202020-04-10%2021-16-45.png)
+
+Either of the two nation traces can be suppressed by blanking its selector field in the cell variables 'trace':
+
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/Screenshot%20from%202020-04-10%2020-55-45.png)
+
+Processed metrics of nations can also be compared side-by-side:
+
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-07-new-per-100k-spain-us.png)
+
+New cases metric is apparently an indicator of trends in the spread of the virus (determined by experimentation). When new cases level off or start to fall, the deaths are near peak, per experience using this spreadsheet.
+
+The proximity between nearest neighbors can also be plotted for nations/compared between nations:
+
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-07-km-per-actuve-spain-us.png)
+
+The active cases are modeled as a square grid fitted across the entire geographical area, based on the population density estimate on Wikipedia. When the distance between active cases levels off or starts to fall, the deaths are near peak, per experience using this spreadsheet.
+
+The modeled/actual deaths can be compared against the Imperial College of London Covid-19 Response Team worst-case model for the UK and the US, found here:
+
+[Impact of non-pharmaceutical interventions (NPIs) to reduce COVID-19 mortality and healthcare demand](https://www.imperial.ac.uk/media/imperial-college/medicine/sph/ide/gida-fellowships/Imperial-College-COVID19-NPI-modelling-16-03-2020.pdf)
+
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-07-deaths-per-100k-italy-us-imperial.png)
+
+Two separate metrics are included for the death rate: %deaths/resolved cases, and %deaths/confirmed cases:
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-percent-world.png)
 
-Two separate metrics are included for the death rate: deaths%/resolved and deaths%/confirmed.
+If the resolved cases data is not trusted, the %deaths/resolved cases trace can be suppressed:
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-percent-world-2.png)
 
-If the resolved cases data is not trusted, the deaths%/resolved can be suppressed.
+The resolved cases data and associated traces are suppressed by setting the cell variable 'recovered data good' =FALSE.
 
-![](https://github.com/CherylJosie/Covid-19/blob/master/plots/Screenshot%20from%202020-04-10%2021-20-35.png)
-
-The data is suppressed by setting the cell variable 'recovered data good' =FALSE
+The suppressed recovered data affects all charts that use that data:
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/Screenshot%20from%202020-04-10%2021-20-35.png)
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/Screenshot%20from%202020-04-10%2021-21-01.png)
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/Screenshot%20from%202020-04-10%2021-20-51.png)
-
-
-
-The suppressed recovered data affects all charts that use that data.
-
-![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-deaths-per-100k-italy.png)
-
-The database can be filtered and plotted by nation.
-
-![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-07-deaths-per-100k-spain-us.png)
-
-Two nations can be compared side-by-side.
-
-![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-deaths-per-100k-spain-us-shift.png)
-
-The two nations can be separated by a time shift for clarity. The model peak still reports the actual timing.
-
-![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-07-new-per-100k-spain-us.png)
-
-Processed metrics of nations can also be compared side-by-side. New cases metric is apparently an indicator of trends in the spread of the virus (determined by experimentation). When new cases level off or start to fall, the deaths are near peak, per experience using this spreadsheet.
-
-![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-07-km-per-actuve-spain-us.png)
-
-The proximity between nearest neighbors can also be plotted for nations/compared between nations. The active cases are modeled as a square grid fitted across the entire geographical area, based on the population density estimate on Wikipedia. When the distance between active cases levels off or starts to fall, the deaths are near peak, per experience using this spreadsheet.
-
-![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-07-deaths-per-100k-italy-us-imperial.png)
-
-The modeled/actual deaths can be compared against the Imperial College of London Covid-19 Response Team worst-case model for the UK and the US, found here:
-
-[Impact of non-pharmaceutical interventions (NPIs) to reduce COVID-19 mortality and healthcare demand](https://www.imperial.ac.uk/media/imperial-college/medicine/sph/ide/gida-fellowships/Imperial-College-COVID19-NPI-modelling-16-03-2020.pdf)
