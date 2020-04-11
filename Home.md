@@ -1,12 +1,12 @@
 Welcome to the Covid-19 wiki! This spreadsheet processes, graphs, and models the Johns Hopkins Covid-19 world time series. Importing updated data is simple and many revealing graphs are generated.
 
-The .ods spreadsheet auto-fills unexpected decreasing time series data in confirmed, deaths, recovered with a copy of the previous value (i.e. decreasing value is assumed goof) and plots the data on a chart as expected.
-
-No manual adjustment of the plot data range is required after importing the latest data. The imported data is processed and copied onto a second set of sheets and the end of the time series is also auto-filled with a copy of the last/greatest date or datum through to the end of the initialized/plotted cell (chart data) range. The XY plot overlays all the remaining 'empty' cells of the range onto the same chart location as the last valid/imported data point in the Johns Hopkins time series. All plots still look OK, and only minor adjustments of the plot axes formatting may be optionally preferred to zoom in on the dates or ranges of interest.
-
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-raw-world-.png)
 
 All three raw series are plotted together for a sanity check on the integrity of the import.
+
+The .ods spreadsheet auto-fills unexpectedly decreasing time series data in confirmed, deaths, recovered with a copy of the previous value (i.e. decreasing value is assumed goof) and plots the data on a chart as expected.
+
+No manual adjustment of the plot data range is required after importing the latest data. The imported data is auto-filled with a copy of the last/greatest date or datum through to the end of the initialized/plotted cell (chart data) range. All plots still look OK after import, and only minor adjustments of the plot axes formatting may be optionally preferred to zoom in on the dates or ranges of interest.
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-processed-world-.png)
 
