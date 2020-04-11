@@ -54,9 +54,13 @@ New cases metric is apparently an indicator of trends in the spread of the virus
 
 The proximity between nearest neighbors can also be plotted for nations/compared between nations.
 
-The active cases are modeled as a square grid fitted across the entire geographical area, based on the population density estimate on Wikipedia. When the distance between active cases levels off or starts to fall, the deaths are near peak, per experience using this spreadsheet:
+The active cases are modeled as a square grid fitted across the entire geographical area, based on the population density estimate on Wikipedia. When the distance between active cases levels off or starts to fall, the deaths are near peak, per my experience with using this spreadsheet:
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-07-km-per-actuve-spain-us.png)
+
+More examples of these two metrics that are indicative/predictive of a coming peak in deaths/day/100K:
+
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/Screenshot%20from%202020-04-10%2021-09-39.png)
 
 The modeled/actual deaths can be compared against the Imperial College of London Covid-19 Response Team worst-case model for the UK and the US, found here:
 
@@ -81,3 +85,5 @@ The suppressed recovered data affects all charts that use that data:
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/Screenshot%20from%202020-04-10%2021-21-01.png)
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/Screenshot%20from%202020-04-10%2021-20-51.png)
+
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/Screenshot%20from%202020-04-10%2021-20-24.png)
