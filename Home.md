@@ -1,22 +1,20 @@
 Welcome to the Covid-19 wiki! This spreadsheet processes, graphs, and models the Johns Hopkins Covid-19 world time series. Importing updated data is simple and many revealing graphs are generated.
 
-All three raw series are plotted together for a sanity check on the integrity of the import:
+All three raw series are summed to a world total and plotted together for a sanity check on the integrity of the import:
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-raw-world-.png)
 
-The .ods spreadsheet auto-fills unexpectedly decreasing time series data in confirmed, deaths, recovered with a copy of the previous value (i.e. decreasing value is assumed goof) and plots the data on a chart as expected.
+The .ods spreadsheet auto-fills unexpectedly decreasing time series data in confirmed, deaths, recovered with a copy of the previous value (i.e. decreasing value is assumed to be either erroneous or missing entry).
 
-No manual adjustment of the plot data range is required after importing the latest data. The imported data is auto-filled with a copy of the last/greatest date or datum through to the end of the initialized/plotted cell (chart data) range. All plots still look OK after import, and only minor adjustments of the plot axes formatting may be optionally preferred to zoom in on the dates or ranges of interest.
+An additional feature of auto-filling is that no manual adjustment of the plot data range is required after importing the latest data. The imported data is auto-filled with a copy of the last/greatest date or datum through to the end of the initialized/plotted cell (chart data) range. All plots still look OK after import, and only minor adjustments of the plot axes formatting may be optionally preferred to zoom in on the dates or ranges of interest.
 
-A daily differentiation series is also plotted to detect short-term trends:
+A daily differentiation series is plotted to detect short-term trends in active cases/day, new cases/day, and deaths/day:
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-processed-world-.png)
 
-In addition to plots of the confirmed, deaths, and recovered data from Johns Hopkins, the .ods spreadsheet generates processed plots from the Johns Hopkins database that look like this:
+The world plots include a Gaussian model that is visually fit by the user to the deaths data. The deaths/day/100K is calculated from the Wikipedia estimate of [World population](https://en.wikipedia.org/wiki/World_population):
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-deaths-per-100k-world.png)
-
-The world plots include a Gaussian model that is visually fit by the user to the deaths data. The deaths/day/100K is calculated from the Wikipedia estimate of [World population](https://en.wikipedia.org/wiki/World_population).
 
 The database can be filtered and plotted by nation:
 
@@ -24,9 +22,9 @@ The database can be filtered and plotted by nation:
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-processed-italy-.png)
 
-![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-deaths-per-100k-italy.png)
+The nation plots include a Gaussian model that is visually fit by the user to the deaths data. The deaths/day/100K is calculated from the Wikipedia estimate of national population on [each nation's respective Wikipedia page](https://en.wikipedia.org/wiki/Italy):
 
-The nation plots include a Gaussian model that is visually fit by the user to the deaths data. The deaths/day/100K is calculated from the Wikipedia estimate of national population on [each nation's respective Wikipedia page](https://en.wikipedia.org/wiki/Italy).
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-deaths-per-100k-italy.png)
 
 Two nations can be compared side-by-side:
 
@@ -48,17 +46,17 @@ Either of the two nation traces can be suppressed by blanking its selector field
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/Screenshot%20from%202020-04-10%2020-55-45.png)
 
-Processed metrics of nations can also be compared side-by-side:
+Processed metrics of nations can also be compared side-by-side.
+
+New cases metric is apparently an indicator of trends in the spread of the virus (determined by experimentation). When new cases level off or start to fall, the deaths are near peak, per my experience with using this spreadsheet:
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-07-new-per-100k-spain-us.png)
 
-New cases metric is apparently an indicator of trends in the spread of the virus (determined by experimentation). When new cases level off or start to fall, the deaths are near peak, per experience using this spreadsheet.
+The proximity between nearest neighbors can also be plotted for nations/compared between nations.
 
-The proximity between nearest neighbors can also be plotted for nations/compared between nations:
+The active cases are modeled as a square grid fitted across the entire geographical area, based on the population density estimate on Wikipedia. When the distance between active cases levels off or starts to fall, the deaths are near peak, per experience using this spreadsheet:
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-07-km-per-actuve-spain-us.png)
-
-The active cases are modeled as a square grid fitted across the entire geographical area, based on the population density estimate on Wikipedia. When the distance between active cases levels off or starts to fall, the deaths are near peak, per experience using this spreadsheet.
 
 The modeled/actual deaths can be compared against the Imperial College of London Covid-19 Response Team worst-case model for the UK and the US, found here:
 
