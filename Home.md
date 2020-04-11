@@ -40,7 +40,7 @@ The two nations can be separated by a time shift for clarity. The model peak sti
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-07-new-per-100k-spain-us.png)
 
-Processed metrics of nations can also be compared side-by-side. New cases metric is apparently and indicator of trends in the spread (determined by experimentation). When new cases level off or start to fall, the deaths are near peak, per experience using this spreadsheet.
+Processed metrics of nations can also be compared side-by-side. New cases metric is apparently an indicator of trends in the spread of the virus (determined by experimentation). When new cases level off or start to fall, the deaths are near peak, per experience using this spreadsheet.
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-07-km-per-actuve-spain-us.png)
 
@@ -48,6 +48,6 @@ The proximity between nearest neighbors can also be plotted for nations/compared
 
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-07-deaths-per-100k-italy-us-imperial.png)
 
-The modeled/actual deaths can be compared against the Imperial College of London's Covid-19 Response Team's worst-case model for the UK and the US, found here:
+The modeled/actual deaths can be compared against the Imperial College of London Covid-19 Response Team worst-case model for the UK and the US, found here:
 
 [Impact of non-pharmaceutical interventions (NPIs) to reduce COVID-19 mortality and healthcare demand](https://www.imperial.ac.uk/media/imperial-college/medicine/sph/ide/gida-fellowships/Imperial-College-COVID19-NPI-modelling-16-03-2020.pdf)
