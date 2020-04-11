@@ -26,6 +26,20 @@ Two separate metrics are included for the death rate: deaths%/resolved and death
 
 If the resolved cases data is not trusted, the deaths%/resolved can be suppressed.
 
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/Screenshot%20from%202020-04-10%2021-20-35.png)
+
+The data is suppressed by setting the cell variable 'recovered data good' =FALSE
+
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/Screenshot%20from%202020-04-10%2021-20-35.png)
+
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/Screenshot%20from%202020-04-10%2021-21-01.png)
+
+![](https://github.com/CherylJosie/Covid-19/blob/master/plots/Screenshot%20from%202020-04-10%2021-20-51.png)
+
+
+
+The suppressed recovered data affects all charts that use that data.
+
 ![](https://github.com/CherylJosie/Covid-19/blob/master/plots/2020-04-08-deaths-per-100k-italy.png)
 
 The database can be filtered and plotted by nation.
